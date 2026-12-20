@@ -1,0 +1,33 @@
+{
+  "catalog_version": "2026.12.18",
+  "catalog_date": "2026-12-18T19:46:51.5617Z",
+  "nvd_total": 8681,
+  "nvd_complete_scores": 8678,
+  "nvd_missing_scores": 3,
+  "kev_count": 35,
+  "non_kev_count": 8646,
+  "kev_mean": 8.308571428571428,
+  "kev_median": 8.2,
+  "non_kev_mean": 6.701677658220525,
+  "non_kev_median": 6.5,
+  "mann_whitney_u": 231271.5,
+  "mann_whitney_p": 6.082824310293838e-08,
+  "fisher_odds_ratio": 9.544926413632842,
+  "fisher_p": 1.1218969619736978e-07,
+  "roc_auc": 0.6921081232689408,
+  "confusion_matrix": [
+    [
+      1834,
+      759
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "kev_recall": 0.5454545454545454,
+  "kev_precision": 0.00784313725490196,
+  "score_coverage_pct": 99.9654417693814,
+  "high_critical_kev_pct": 88.57142857142857,
+  "high_critical_non_kev_pct": 44.81082957306491
+}
